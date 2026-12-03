@@ -1,0 +1,6 @@
+{
+  "name": "ITP Market · Plataforma Institucional de Intercambio Académico",
+  "description": "Plataforma institucional de intercambio académico C2C para la comunidad estudiantil del Instituto Tecnológico de Pachuca (TecNM / ITP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
